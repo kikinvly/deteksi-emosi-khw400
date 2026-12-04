@@ -1,0 +1,4 @@
+Algoritma,Akurasi (%)
+Support Vector Machine (SVM),86.12
+Multinomial Naive Bayes,68.42
+Random Forest,82.78
